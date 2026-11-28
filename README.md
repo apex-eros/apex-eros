@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jayesh-g-16a708250)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/apex-eros)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaygangi27@gmail.com)
 
 ---
 
@@ -35,7 +35,7 @@ Basically, I like making computers do the heavy lifting. 😄
 |---|---|
 | 💳 [Credit Risk Analytics](https://github.com/apex-eros/Credit-Risk-Analytics) | Machine learning-based credit risk prediction with FastAPI and Streamlit. |
 | 🚗 [Vehicle Insurance Prediction](https://github.com/apex-eros/Vehicle-Insurance-MLOps) | End-to-end MLOps pipeline using MongoDB, AWS, Docker and GitHub Actions. |
-| 🧠 [LLM Resume Parser](https://github.com/apex-eros) | Fine-tuned Llama 3.2 3B using PEFT/LoRA for structured resume information extraction. |
+| 🧠 [LLM Resume Parser] | Fine-tuned Llama 3.2 3B using PEFT/LoRA for structured resume information extraction. |
 
 *More projects, experiments, and probably a few questionable hyperparameter choices coming soon.*
 
